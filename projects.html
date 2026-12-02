@@ -37,7 +37,7 @@
 <div class="wrap page-head">
   <p class="eyebrow">02 / projects</p>
   <h2 class="page-title">What I've built</h2>
-  <p class="page-sub">A progress snapshot reviewed on 1 December 2026 against current repository documentation and recent commits. Prototype status is not a claim of a finished release.</p>
+  <p class="page-sub">A progress snapshot reviewed on 2 December 2026 against repository documentation, recent commits and the latest available CI runs. Prototype status is not a claim of a finished release.</p>
 </div>
 
 <section style="padding-top:0; border-top:none;">
@@ -81,10 +81,11 @@
 
       <div class="prow">
         <div class="pname">JARVIS (Python)</div>
-        <div class="ptype">Windows AI assistant</div>
-        <div class="pstatus">● experimental</div>
+        <div class="ptype">Native Windows desktop assistant</div>
+        <div class="pstatus">● installer CI passing</div>
         <div class="pdesc">
-          A Windows personal-assistant experiment exploring voice interaction, model-provider routing, desktop UI and carefully gated device automation. It is not being presented as a finished release.
+          A native Windows workspace with provider routing, local memory, tasks and bounded multi-agent/document workflows. The latest CI and Windows installer workflows passed on 1 December 2026; no public release is published yet. Advanced browser, desktop and messaging integrations remain approval-gated foundations.
+          <a href="https://github.com/bruce-Bana/JARVIS">Source repository ↗</a>
         </div>
       </div>
 
@@ -99,9 +100,10 @@
 
       <div class="prow"><div class="pname">Vivilo</div><div class="ptype">Android media app</div><div class="pstatus">● UI refinement</div><div class="pdesc">A Kotlin and Jetpack Compose media app. Recent changes focus on a compact search header and category controls; APK builds are automated. Stable in-place updates depend on configuring the signing key. <a href="https://github.com/bruce-Bana/Vivilo/releases/latest">Releases ↗</a></div></div>
       <div class="prow"><div class="pname">BanaOffice</div><div class="ptype">Windows office suite</div><div class="pstatus">● engineering preview</div><div class="pdesc">Apache OpenOffice source fork with a Windows Start Center prototype and generated MSI. Clean-machine installation, runtime validation, UNO bridge repair and BanaOffice branding remain release blockers. <a href="https://github.com/bruce-Bana/BanaOffice">Repository ↗</a></div></div>
-      <div class="prow"><div class="pname">BanaOS</div><div class="ptype">x86_64 Linux live ISO</div><div class="pstatus">● engineering preview</div><div class="pdesc">Tiny Core Linux 17.1-based desktop remaster with JWM, a Windows-inspired taskbar and Start menu. CI checks the ISO and UEFI boot path; physical hardware and persistence validation remain.</div></div>
+      <div class="prow"><div class="pname">BanaOS</div><div class="ptype">x86_64 Linux live ISO</div><div class="pstatus">● UEFI test blocked</div><div class="pdesc">Tiny Core Linux 17.1-based desktop remaster with JWM, a Windows-inspired taskbar and Start menu. The latest pipeline built the ISO and checked boot metadata, but the UEFI QEMU smoke test failed. Physical boot and persistence remain unverified. <a href="https://github.com/bruce-Bana/BanaOs/actions/runs/45756836287">Latest CI result ↗</a></div></div>
       <div class="prow"><div class="pname">Bana City</div><div class="ptype">Windows 3D game</div><div class="pstatus">● playable prototype</div><div class="pdesc">A single-player Windows x64 city prototype with vehicles, traffic, pedestrians, police, seven missions and enterable interiors. CI checks assets and vehicle behaviour; visuals and hands-on playtesting still need work. <a href="https://github.com/bruce-Bana/BanaCity/releases/tag/windows-preview">Windows preview ↗</a></div></div>
-      <div class="prow"><div class="pname">Bana Creative Studio</div><div class="ptype">Supabase web app</div><div class="pstatus">● live web app</div><div class="pdesc">A separate studio website with Supabase authentication, row-level-secured client records, project tracking, messages and staff tools. <a href="https://eqmghqnaqyswxymzzxwi.supabase.co/functions/v1/studio-site">Open website ↗</a></div></div>
+      <div class="prow"><div class="pname">Bana Creative Studio</div><div class="ptype">Supabase web app</div><div class="pstatus">● live · checks passing</div><div class="pdesc">A separate studio website with Supabase authentication, row-level-secured client records, project tracking, messages and staff tools. Automated web validation passed on 1 December 2026. <a href="https://eqmghqnaqyswxymzzxwi.supabase.co/functions/v1/studio-site">Open website ↗</a></div></div>
+      <div class="prow"><div class="pname">BanaChat</div><div class="ptype">Guest chatroom</div><div class="pstatus">● deployment needs repair</div><div class="pdesc">A public guest-username chatroom using Firebase Realtime Database. The latest GitHub Pages deployment workflow failed; Firebase anonymous sign-in, database rules and a two-device messaging test still need confirmation. <a href="https://github.com/bruce-Bana/portfolio-site">Source repository ↗</a></div></div>
     </div>
   </div>
 </section>
