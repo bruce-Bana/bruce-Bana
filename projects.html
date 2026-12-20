@@ -38,7 +38,7 @@
   <p class="eyebrow">02 / projects</p>
   <h2 class="page-title">What I've built</h2>
   <p class="page-sub">A progress snapshot reviewed on 16 December 2026 against current repository documentation. Prototype status is not a claim of a finished release.</p>
-  <p class="page-sub">19 December review: No new product-feature commit or release was found since the 18 December review; repository heads remain unchanged. BanaCity's 8 December traffic-simulation change (eadc696) has passing Windows build and validation evidence, but later runs on a different commit (2c6607e8) failed, so the earlier pass must not be presented as current-head status. BanaTrade's production smoke test (run 50431935840) and live-order reconciliation (run 50428951275) both failed on 19 December against unchanged commit 74420d6; the failures are recurring and live execution remains gated.</p>
+  <p class="page-sub">20 December review: BEX for Android is a separate Kotlin/Jetpack Compose project from BEX CLI ULTRA. Its hardening commit 4f1811f adds non-destructive Room migration, bounded ZIP handling, staged file operations, durable WorkManager downloads, HTTPS-only remote media, disabled automatic app-data backups and release shrinking. Standalone ZIP and sample migration checks are documented as passing, but GitHub Android workflow run 50552926184 failed, so no APK build is verified. A GitLab CI alternative was added, with no successful pipeline result yet. BanaTrade remains production-gated; BanaCity has passing and failing CI evidence on different commits.</p>
 </div>
 
 <section style="padding-top:0; border-top:none;">
@@ -71,6 +71,7 @@
         </div>
       </div>
 
+<div class="prow"><div class="pname">BEX for Android</div><div class="ptype">Kotlin media player & file manager</div><div class="pstatus">● hardening implemented · Android CI failed</div><div class="pdesc">A separate native Android app from BEX CLI ULTRA, built with Kotlin and Jetpack Compose. Recent hardening adds non-destructive Room v2-to-v3 migration, bounded ZIP inspection/extraction, staged file operations, durable WorkManager downloads, HTTPS-only remote media, disabled automatic app-data backups and release R8/resource shrinking. Standalone ZIP safety and sample migration checks are documented as passing, but GitHub Actions run 50552926184 failed, so no successful APK build is verified. A GitLab CI alternative was added but has no verified successful run. <a href="https://github.com/bruce-Bana/BEX">Source repository ↗</a> <a href="https://github.com/bruce-Bana/BEX/commit/4f1811fe7f57cacb49b74fab8823697fb4f595aa">Hardening change ↗</a> <a href="https://github.com/bruce-Bana/BEX/actions/runs/50552926184">Android CI failure ↗</a></div></div>
       <div class="prow">
         <div class="pname">Auto-research</div>
         <div class="ptype">Node.js research tool</div>
